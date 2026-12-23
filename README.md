@@ -6,6 +6,8 @@
 
 A tiny Python program that writes one line (under 160 characters): the text
 your empty coffee mug would send you at 3 PM, pleading for a refill.
+The mug speaks in first person, a little wounded, like it has spent
+the whole afternoon auditioning as mere desk decor.
 
 ## Run
 
